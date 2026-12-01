@@ -1,7 +1,7 @@
 # Package catalogs already generated and published by CI.
 pkgbase=lunaos-appstream-data
 pkgname=('lunaos-appstream-data' 'chaotic-aur-appstream-data' 'lunaos-appstream-data-common' 'archlinux-appstream-data')
-pkgver=20261130
+pkgver=20261201
 pkgrel=1
 pkgdesc='AppStream application catalogs for LunaOS, Arch Linux, and Chaotic-AUR'
 arch=('any')
@@ -12,9 +12,9 @@ options=('!strip' '!debug')
 source=("${url}/releases/download/${pkgver}-${pkgrel}/lunaos-appstream-data-${pkgver}.tar.gz"
         "${url}/releases/download/${pkgver}-${pkgrel}/chaotic-aur-appstream-data-${pkgver}.tar.gz"
         "${url}/releases/download/${pkgver}-${pkgrel}/archlinux-appstream-data-${pkgver}.tar.gz")
-sha256sums=('461f64f9e50caec512a3b6f9f9046c9da6329ae87e027d190ea6cb3c8adc2d14'
-            '37ae6c06c961b97f7d86d0cea5a653cf27997473c719ca0a7fd5e8b3548596d6'
-            '13c7f0f677663e42961ff3d2dc6a554107044b242ca1d7d96db7205155c00bde')
+sha256sums=('08a55a1b0e5530429c5fcf4e162803e0cf8d047058ed9f874f1f156e11d61f83'
+            '88bdde70941cd1080d6ca1682105347a890c4606421f43f579e17e635d5936d0'
+            '389baa274fa74d4c83b1c9383010676dd7d25093756820383879b507e73cde91')
 
 _install_catalog() {
   install -dm755 "$pkgdir/usr/share"
