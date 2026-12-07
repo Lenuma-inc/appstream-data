@@ -1,18 +1,18 @@
 pkgbase = lunaos-appstream-data
 	pkgdesc = AppStream application catalogs for LunaOS, Arch Linux, and Chaotic-AUR
-	pkgver = 20261206
+	pkgver = 20261207
 	pkgrel = 1
 	url = https://github.com/Lenuma-inc/appstream-data
 	arch = any
 	license = LicenseRef-AppStream-Data
 	options = !strip
 	options = !debug
-	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261206-1/lunaos-appstream-data-20261206.tar.gz
-	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261206-1/chaotic-aur-appstream-data-20261206.tar.gz
-	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261206-1/archlinux-appstream-data-20261206.tar.gz
-	sha256sums = f59303cf57d07514c4140aac8245febc6a007ebb689990f5da0a7ef658f9aae6
-	sha256sums = 43c0c68cfa18febce8608368151fa3cd5b32f3d1e4828edf3e3171849ebafbf2
-	sha256sums = da6b83a62fc03448b8a003a9d20f4b7a2d529ccf3da5d1f462323ab2ac448f18
+	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261207-1/lunaos-appstream-data-20261207.tar.gz
+	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261207-1/chaotic-aur-appstream-data-20261207.tar.gz
+	source = https://github.com/Lenuma-inc/appstream-data/releases/download/20261207-1/archlinux-appstream-data-20261207.tar.gz
+	sha256sums = 5e97255a8ae3a12a97588f43a3032ee53789fb4cb0f5a286249261af3fc8acb8
+	sha256sums = 1c64ca18f70aa78825f31e25d3d467c765c8f893e6a46d74d06bf4d887513e34
+	sha256sums = 7579cbe4f3c4c2577b7f44ace9bc6b10000fb281695415b681bbc11da3308ada
 
 pkgname = lunaos-appstream-data
 	pkgdesc = AppStream application catalog and icons for the LunaOS repository
